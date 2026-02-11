@@ -103,7 +103,8 @@ class LeadCrafter
                             <p class="description">
                                 <?php esc_html_e('Found in your Kit.com account settings under API.', 'leadcrafter-lead-magnets'); ?>
                                 <br>
-                                <a href="https://app.kit.com/account_settings/developer_settings" target="_blank" rel="noopener">
+                                <a href="https://app.kit.com/account_settings/developer_settings" target="_blank"
+                                    rel="noopener">
                                     <?php esc_html_e('→ Go to Kit.com Developer Settings', 'leadcrafter-lead-magnets'); ?>
                                 </a>
                                 <span style="color: #666; font-size: 11px;">
@@ -130,7 +131,8 @@ class LeadCrafter
                                 <br>
                                 2. <?php esc_html_e('Click on your form to edit it', 'leadcrafter-lead-magnets'); ?>
                                 <br>
-                                3. <?php esc_html_e('Copy the ID number from the URL (e.g., 8953939 from /forms/designers/8953939/edit)', 'leadcrafter-lead-magnets'); ?>
+                                3.
+                                <?php esc_html_e('Copy the ID number from the URL (e.g., 8953939 from /forms/designers/8953939/edit)', 'leadcrafter-lead-magnets'); ?>
                                 <br>
                                 <span style="color: #666; font-size: 11px;">
                                     <?php esc_html_e('(The Form ID is the number in the URL path)', 'leadcrafter-lead-magnets'); ?>
@@ -154,7 +156,7 @@ class LeadCrafter
                 </table>
                 <?php submit_button(); ?>
             </form>
-            
+
             <div class="card" style="max-width: 600px; margin-top: 20px; border-left: 4px solid #2563eb;">
                 <h2>
                     <?php esc_html_e('🚀 Quick Setup Guide', 'leadcrafter-lead-magnets'); ?>
@@ -163,29 +165,30 @@ class LeadCrafter
                     <li>
                         <strong><?php esc_html_e('Get your Kit.com API Secret:', 'leadcrafter-lead-magnets'); ?></strong>
                         <br>
-                        <?php esc_html_e('Visit', 'leadcrafter-lead-magnets'); ?> 
+                        <?php esc_html_e('Visit', 'leadcrafter-lead-magnets'); ?>
                         <a href="https://app.kit.com/account_settings/developer_settings" target="_blank" rel="noopener">
                             <?php esc_html_e('Kit.com Developer Settings', 'leadcrafter-lead-magnets'); ?>
-                        </a> 
+                        </a>
                         <?php esc_html_e('and copy your API Secret', 'leadcrafter-lead-magnets'); ?>
                     </li>
                     <li style="margin-top: 10px;">
                         <strong><?php esc_html_e('Find your Form ID:', 'leadcrafter-lead-magnets'); ?></strong>
                         <br>
-                        <?php esc_html_e('Go to', 'leadcrafter-lead-magnets'); ?> 
+                        <?php esc_html_e('Go to', 'leadcrafter-lead-magnets'); ?>
                         <a href="https://app.kit.com/forms" target="_blank" rel="noopener">
                             <?php esc_html_e('Kit.com Forms', 'leadcrafter-lead-magnets'); ?>
-                        </a>, 
+                        </a>,
                         <?php esc_html_e('click your form, and copy the ID from the URL path', 'leadcrafter-lead-magnets'); ?>
                     </li>
                     <li style="margin-top: 10px;">
                         <strong><?php esc_html_e('Add the shortcode:', 'leadcrafter-lead-magnets'); ?></strong>
                         <br>
-                        <?php esc_html_e('Use', 'leadcrafter-lead-magnets'); ?> <code>[leadcrafter]</code> <?php esc_html_e('in any post or page', 'leadcrafter-lead-magnets'); ?>
+                        <?php esc_html_e('Use', 'leadcrafter-lead-magnets'); ?> <code>[leadcrafter]</code>
+                        <?php esc_html_e('in any post or page', 'leadcrafter-lead-magnets'); ?>
                     </li>
                 </ol>
             </div>
-            
+
             <div class="card" style="max-width: 600px; margin-top: 20px;">
                 <h2>
                     <?php esc_html_e('Generate High-Value Leads', 'leadcrafter-lead-magnets'); ?>
@@ -207,7 +210,7 @@ class LeadCrafter
     {
         wp_register_style('leadcrafter-style', LEADCRAFTER_URL . 'assets/css/leadcrafter.css', array(), LEADCRAFTER_VERSION);
         wp_register_script('leadcrafter-script', LEADCRAFTER_URL . 'assets/js/leadcrafter.js', array(), LEADCRAFTER_VERSION, true);
-        
+
         // Always localize the script when it's registered so it's available when enqueued
         wp_localize_script('leadcrafter-script', 'leadCrafterData', array(
             'ajaxUrl' => admin_url('admin-ajax.php'),

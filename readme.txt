@@ -72,8 +72,13 @@ This service is provided by **Kit (formerly ConvertKit)**:
 == Changelog ==
 
 = 1.2.2 =
+<<<<<<< HEAD
 * **WordPress.org Compliance**: Added external services documentation for Kit.com (ConvertKit) API integration
 * **Documentation**: Included terms of service and privacy policy links as required by WordPress Plugin Directory guidelines
+=======
+* **Maintenance**: Maintenance release with latest WordPress compatibility testing.
+* **Update**: Confirmed compatibility with WordPress 6.7.
+>>>>>>> cfa2002 (Release v1.2.2)
 
 = 1.2.1 =
 * **CRITICAL BUG FIXES**: Fixed fatal error preventing plugin activation
