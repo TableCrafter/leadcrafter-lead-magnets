@@ -2,8 +2,8 @@
 Contributors: fahdi
 Tags: email marketing, convertkit, lead magnets, marketing automation, email marketing tools
 Requires at least: 5.0
-Tested up to: 6.9
-Stable tag: 1.2.2
+Tested up to: 7.0
+Stable tag: 1.2.3
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -71,14 +71,14 @@ This service is provided by **Kit (formerly ConvertKit)**:
 
 == Changelog ==
 
+= 1.2.3 =
+* **Compatibility**: Tested with WordPress 7.0.
+* **Maintenance**: Bumped supported WordPress version.
+* **Fix**: Cleaned up stray git merge-conflict markers in the 1.2.2 changelog entry.
+
 = 1.2.2 =
-<<<<<<< HEAD
-* **WordPress.org Compliance**: Added external services documentation for Kit.com (ConvertKit) API integration
-* **Documentation**: Included terms of service and privacy policy links as required by WordPress Plugin Directory guidelines
-=======
-* **Maintenance**: Maintenance release with latest WordPress compatibility testing.
-* **Update**: Confirmed compatibility with WordPress 6.7.
->>>>>>> cfa2002 (Release v1.2.2)
+* **WordPress.org Compliance**: Added external services documentation for Kit.com (ConvertKit) API integration.
+* **Documentation**: Included terms of service and privacy policy links as required by WordPress Plugin Directory guidelines.
 
 = 1.2.1 =
 * **CRITICAL BUG FIXES**: Fixed fatal error preventing plugin activation
